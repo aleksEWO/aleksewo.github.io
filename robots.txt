@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aleksewo.github.io/sitemap.xml
